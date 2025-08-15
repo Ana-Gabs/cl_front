@@ -31,6 +31,8 @@ import EscalasDashboard from './pages/reactivos/EscalasDashboard.js';
 import EditarDimension from './pages/reactivos/EditarDimension.js';
 import EditarEscala from './pages/reactivos/EditarEscala.js';
 
+import AnalisisDashboard from './pages/analisis/AnalisisDashboard.js';
+import AnalisisCuestionario from './pages/analisis/AnalisisCuestionario.js';
 
 import CuestionariosDashboard from './pages/CuestionariosDashboard.js';
 import RegistroCuestionario from './pages/RegistroCuestionario.js';
@@ -78,6 +80,9 @@ function App() {
                 <Route path="/empleados" element={<PrivateRoute allowedRoles={['administrador']}> <Empleados /> </PrivateRoute>} />
                 <Route path="/dashboard" element={<PrivateRoute allowedRoles={['administrador']}> <Dashboard /> </PrivateRoute>} />
                 <Route path="/clientes" element={<PrivateRoute allowedRoles={['administrador']}> <ClientesDashboard /> </PrivateRoute>} />
+                <Route path="/analisis" element={<PrivateRoute allowedRoles={['administrador']}> <AnalisisDashboard /> </PrivateRoute>} />
+                <Route path="/AnalisisCuestionario" element={<PrivateRoute allowedRoles={['administrador']}> <AnalisisCuestionario /> </PrivateRoute>} />
+                
 
                 <Route path="/EditarEmpleado" element={<PrivateRoute allowedRoles={['administrador']}> <EditarEmpleado /> </PrivateRoute>} />
                 <Route path="/Empleados-dashboard" element={<PrivateRoute allowedRoles={['administrador']}> <EmpledosDashboard /> </PrivateRoute>} />
