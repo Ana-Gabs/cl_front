@@ -42,6 +42,8 @@ import EditarSeccion from './pages/EditarSeccion.js';
 import InicioClientes from './pages/inicio_clientes.js';
 import InicioEmpleado from './pages/inicio_empleado.js';
 import FormularioCliente from './pages/formulario/formulario.js';
+import CapturaRespuestas   from './pages/captura/CapturaRespuestas';
+
 
 import './App.css';
 
@@ -123,7 +125,9 @@ function App() {
                 <Route path="/preguntas" element={<ReactivosDashboard />} />
                 <Route path="/agregarusuarios" element={<AgregarUsuarios />} />
                 <Route path="/agregarreactivo" element={<AgregarReactivo />} />
+                <Route path="/captura/respuestas" element={<CapturaRespuestas />} />
               </Routes>
+              
             </div>
           </Router>
         </SnackbarProvider>

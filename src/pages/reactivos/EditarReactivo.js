@@ -24,7 +24,7 @@ const EditarReactivo = () => {
         }
 
         // Cargar datos del reactivo
-        const responseReactivo = await fetch(`http://localhost:3005/api/reactivos/get`, {
+        const responseReactivo = await fetch(`http://localhost:3001/api/reactivos/get`, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({ id: reactivoData._id })
@@ -40,12 +40,12 @@ const EditarReactivo = () => {
         });
 
         // Cargar dimensiones
-        const resDim = await fetch(`http://localhost:3005/api/dimensiones`);
+        const resDim = await fetch(`http://localhost:3001/api/dimensiones`);
         const dataDim = await resDim.json();
         setDimensiones(dataDim);
 
         // Cargar escalas
-        const resEsc = await fetch(`http://localhost:3005/api/escalas`);
+        const resEsc = await fetch(`http://localhost:3001/api/escalas`);
         const dataEsc = await resEsc.json();
         setEscalas(dataEsc);
 
@@ -69,7 +69,7 @@ const EditarReactivo = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const response = await fetch(`http://localhost:3005/api/reactivos/update`, {
+      const response = await fetch(`http://localhost:3001/api/reactivos/update`, {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ id: reactivoData._id, ...form })

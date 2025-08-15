@@ -15,7 +15,7 @@ const PreguntasDashboard = () => {
 
   const fetchPreguntas = async () => {
     try {
-      const response = await fetch('http://localhost:3005/api/reactivos');
+      const response = await fetch('http://localhost:3001/api/reactivos');
       const data = await response.json();
       if (!response.ok) throw new Error(data.message || 'Error al cargar preguntas');
       setPreguntas(data);
@@ -55,7 +55,7 @@ const PreguntasDashboard = () => {
   const eliminarPregunta = async (id) => {
     if (!window.confirm('¿Estás seguro de eliminar esta pregunta?')) return;
     try {
-      const response = await fetch(`http://localhost:3005/api/reactivos/delete`, {
+      const response = await fetch(`http://localhost:3001/api/reactivos/delete`, {
         method: 'DELETE',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ id }),

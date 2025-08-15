@@ -14,7 +14,7 @@ const EscalasDashboard = () => {
 
   const fetchEscalas = async () => {
     try {
-      const response = await fetch('http://localhost:3005/api/escalas');
+      const response = await fetch('http://localhost:3001/api/escalas');
       const data = await response.json();
       if (!response.ok) throw new Error(data.message || 'Error al cargar escalas');
       setEscalas(data);
@@ -44,7 +44,7 @@ const EscalasDashboard = () => {
   const eliminarEscala = async (id) => {
     if (!window.confirm('¿Estás seguro de eliminar esta escala?')) return;
     try {
-      const response = await fetch(`http://localhost:3005/api/escalas/delete`, {
+      const response = await fetch(`http://localhost:3001/api/escalas/delete`, {
         method: 'DELETE',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ id }),

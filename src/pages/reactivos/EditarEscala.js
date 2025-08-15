@@ -58,7 +58,7 @@ const EditarEscala = () => {
     }
 
     try {
-      const response = await fetch('http://localhost:3005/api/escalas/update', {
+      const response = await fetch('http://localhost:3001/api/escalas/update', {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

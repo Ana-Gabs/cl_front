@@ -30,7 +30,7 @@ const RegistroDimension = () => {
     }
 
     try {
-      const response = await fetch('http://localhost:3005/api/dimensiones', {
+      const response = await fetch('http://localhost:3001/api/dimensiones', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(form),

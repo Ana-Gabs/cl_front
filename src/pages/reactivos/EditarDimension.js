@@ -36,7 +36,7 @@ const EditarDimension = () => {
     }
 
     try {
-      const response = await fetch('http://localhost:3005/api/dimensiones/update', {
+      const response = await fetch('http://localhost:3001/api/dimensiones/update', {
         method: 'PUT',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

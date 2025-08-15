@@ -33,7 +33,7 @@ const RegistroEscala = () => {
     }
 
     try {
-      const response = await fetch('http://localhost:3005/api/escalas', {
+      const response = await fetch('http://localhost:3001/api/escalas', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({

@@ -22,8 +22,8 @@ const RegistroReactivo = () => {
     const fetchData = async () => {
       try {
         const [dimsRes, escalasRes] = await Promise.all([
-          fetch('http://localhost:3005/api/dimensiones'),
-          fetch('http://localhost:3005/api/escalas'),
+          fetch('http://localhost:3001/api/dimensiones'),
+          fetch('http://localhost:3001/api/escalas'),
         ]);
 
         const dimensiones = await dimsRes.json();
@@ -55,7 +55,7 @@ const RegistroReactivo = () => {
     }
 
     try {
-      const response = await fetch('http://localhost:3005/api/reactivos', {
+      const response = await fetch('http://localhost:3001/api/reactivos', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(form),
